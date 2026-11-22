@@ -34,11 +34,11 @@ Jane Downer (PhD student; previously at Illinois Tech; Co-advised with Prof. Bin
 
 Gang (Garrett) Luo (PhD student; previously at Xi'an Jiaotong University)
 
-Gorka Zamorano Oró (MS student)
-
-Alex Calatrava (MS student)
-
 Noor Rehman (MS student)
+
+Arman Iskender (MS student)
+
+Alex Koci (Undergraduate student)
 
 
 ## alumni
@@ -56,8 +56,13 @@ Yi Yu (MS student)
 
 Ashu Meena (MS student)
 
+Gorka Zamorano Oró (MS student)
+
+Alex Calatrava (MS student)
 
 ## Visiting/Extern/Intern Students (In Person & Remote)
+Karim El Husseini (Graduate student, PhD advisor: Dr. Ian A. Kash and Dr. Xinhua Zhang, University of Illinois Chicago, Visiting Time: May 2026 summer - Present, supported by IDEAL Institute)
+
 Duan Tu (Graduate student, PhD advisor: Dr. Lev Reyzin, University of Illinois Chicago, Visiting Time: May 2025 - Present, supported by IDEAL Institute)
 
 Ziyan Liu (Cornell University, Visiting Time: March 2025 - Present, paper accepted by ICLR)
