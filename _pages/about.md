@@ -47,6 +47,7 @@ Ren Wang is an Assistant Professor in the Department of Electrical and Computer 
     <h2>Recent Activities</h2>
     <hr>
     <ul>
+       <li><strong>12/2026</strong> Glad to be selected as an MLSP Technical Committee member for the 2027-2029 term. </li>
       <li><strong>12/2026</strong> Three papers from our lab on AI Agents Behaviour Explanation and Agentic Trajectory Unlearning have been accepted to ICLR 2027 (acceptance rate=10876/42762=25.43%). Congrats to Yingdan and Karim! </li>
       <li><strong>11/2026</strong> Our paper Event-Structured Physics-Informed Neural Networks for Differentiable Critical Clearing Boundaries has been accepted by AAAI 2027 (acceptance rate=5545/42024=13.19%). Congrats to Baoli! </li>
       <li><strong>11/2026</strong> I was invited to present talks on machine unlearning and trustworthy AI at the University of Houston and South Dakota State University.  </li>
