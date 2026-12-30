@@ -47,7 +47,7 @@ Ren Wang is an Assistant Professor in the Department of Electrical and Computer 
     <h2>Recent Activities</h2>
     <hr>
     <ul>
-      <li><strong>01/2027</strong> I will give a talk at the Joint Mathematics Meeting - special session on Recent Advances in Scientific Machine Learning: Theory, Algorithms, and Applications.   </li>
+      <li><strong>01/2027</strong> I will give a talk at the Joint Mathematics Meeting - special session on Recent Advances in Scientific Machine Learning: Theory, Algorithms, and Applications. </li>
       <li><strong>12/2026</strong> I was invited to present talks on What Should AI Learn, Retain, and Forget at Tsinghua University and Peking University.  </li>
       <li><strong>12/2026</strong> Glad to be selected as a Machine Learning for Signal Processing (MLSP) Technical Committee member for the 2027-2029 term. </li>
       <li><strong>12/2026</strong> Three papers from our lab on AI Agents Behaviour Explanation and Agentic Trajectory Unlearning have been accepted to ICLR 2027 (acceptance rate=10876/42762=25.43%). Congrats to Yingdan and Karim! </li>
